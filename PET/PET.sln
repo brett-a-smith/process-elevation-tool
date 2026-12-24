@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PET", "PET.csproj", "{8FBB877F-F8C8-4763-9498-7744A5D25011}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{B8B084EA-258C-4AA0-894C-E6C6492B406A}"
+	ProjectSection(SolutionItems) = preProject
+		ui_icon.ico = ui_icon.ico
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PET-INSTALL", "..\PET-INSTALL\PET-INSTALL.csproj", "{E5EBEFD7-FC69-4EAD-846E-5BA4B8E204D8}"
+	ProjectSection(ProjectDependencies) = postProject
+        {8FBB877F-F8C8-4763-9498-7744A5D25011} = {8FBB877F-F8C8-4763-9498-7744A5D25011}
+    EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8FBB877F-F8C8-4763-9498-7744A5D25011}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FBB877F-F8C8-4763-9498-7744A5D25011}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FBB877F-F8C8-4763-9498-7744A5D25011}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FBB877F-F8C8-4763-9498-7744A5D25011}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5EBEFD7-FC69-4EAD-846E-5BA4B8E204D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5EBEFD7-FC69-4EAD-846E-5BA4B8E204D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5EBEFD7-FC69-4EAD-846E-5BA4B8E204D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5EBEFD7-FC69-4EAD-846E-5BA4B8E204D8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A073579F-A95D-4D43-9549-DB9B17BA6539}
+	EndGlobalSection
+EndGlobal
